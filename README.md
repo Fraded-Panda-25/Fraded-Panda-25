@@ -51,7 +51,7 @@ I like working on problems that have a clear real-world use case. My goal isn't 
 ### 📚 Currently Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=typescript,react,angular" alt="Currently learning" />
+  <img src="https://skillicons.dev/icons?i=typescript,react" alt="Currently learning" />
 </p>
 
 ### 🧪 Explored
